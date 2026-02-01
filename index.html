@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Typing Speed & Accuracy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Typing Speed & Accuracy</h1>
+
+        <div id="text-display">
+            <p id="text-to-type"></p>
+        </div>
+
+        <textarea id="text-input" placeholder="Start typing here..."></textarea>
+
+        <div id="stats">
+            <p>Time: <span id="timer">0</span> sec</p>
+            <p>WPM: <span id="wpm">0</span></p>
+            <p>Accuracy: <span id="accuracy">0</span>%</p>
+        </div>
+
+        <div id="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+
+        <button id="reset-btn">Reset / New Paragraph</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
